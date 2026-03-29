@@ -1,0 +1,26 @@
+{
+  "term": "Despairchasm",
+  "definition": "The widening economic and psychological gulf between population groups experiencing deaths of despair (suicide, drug overdose, alcohol-related mortality) and those maintaining stable life expectancy, characterized by diverging mortality rates, income trajectories, and social mobility outcomes.",
+  "etymology": "Compound noun combining \"despair\" (from the established \"deaths of despair\" framework by economists Anne Case and Angus Deaton) with \"chasm\" (metaphorically representing the widening divide). The construction creates a vivid image of an expanding gulf in mortality and economic outcomes.",
+  "field": "Behavioral Economics",
+  "subfields": [
+    "Behavioral Economics",
+    "Health Economics",
+    "Labor Economics"
+  ],
+  "jel_codes": [
+    "I10",
+    "I14",
+    "J24"
+  ],
+  "synonyms": [
+    "deaths-of-despair divide"
+  ],
+  "related_concepts": [
+    "Deaths of despair",
+    "Regional inequality",
+    "Socioeconomic health gradient"
+  ],
+  "first_usage": "2026",
+  "status": "emerging"
+}

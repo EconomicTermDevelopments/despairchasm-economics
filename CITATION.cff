@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Introducing Despairchasm: A Computational Framework for Behavioral Economics"
+authors:
+  - name: "Economic Research Collective"
+version: "1.0.0"
+date-released: "2026-02-17"
+license: MIT
+repository-code: "https://github.com/EconomicTermDevelopments/despairchasm-economics"
+keywords:
+  - economics
+  - despairchasm
+  - behavioral-economics
+  - computational-framework
+  - emerging-terminology
+abstract: "Despairchasm is defined here as the widening economic and psychological gulf between population groups experiencing deaths of despair (suicide, drug overdose, alcohol-related mortality) and those maintaining stable life expectancy, characterized by diverging mortality rates, income trajectories, and social mobility outcomes. This paper develops Despairchasm as a computational framework for behavioral economics by linking the concept to widening socioeconomic and health divide linked to deaths-of-despair dynamics, formalizing interacting shocks in labor insecurity, social disconnection, and health burden generating persistent divergence, and operationalizing Despairchasm with a transparent index built from channels such as mortality gap, income divergence, employment insecurity, and mental health burden, while also showing how Despairchasm can support comparative statics, empirical measurement, and policy simulation in reproducible economic research."

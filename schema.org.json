@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "Despairchasm",
+  "description": "The widening economic and psychological gulf between population groups experiencing deaths of despair (suicide, drug overdose, alcohol-related mortality) and those maintaining stable life expectancy, characterized by diverging mortality rates, income trajectories, and social mobility outcomes.",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "Economic Terminology",
+    "datePublished": "2026-02-17"
+  },
+  "termCode": "I10"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://economictermdevelopments.github.io/despairchasm-economics/sitemap.xml
